@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Stock</title>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="topbar">
+Player: <span id="playerName"></span> |
+Money: $<span id="money"></span>
+</div>
+
+<h1 id="stockName"></h1>
+
+<div class="news">
+📰 <span id="news"></span>
+</div>
+
+Price: $<span id="price"></span>
+
+<br><br>
+
+Your Shares: <span id="shares"></span>
+
+<br><br>
+
+<button onclick="buy()">Buy</button>
+<button onclick="sell()">Sell</button>
+
+<br><br>
+
+<h3>Limit Order</h3>
+
+Buy when price ≤
+
+<input id="limitPrice">
+
+<button onclick="setLimit()">Set</button>
+
+<br><br>
+
+<h3>Stop Loss</h3>
+
+Sell when price ≤
+
+<input id="stopPrice">
+
+<button onclick="setStop()">Set</button>
+
+<br><br>
+
+<canvas id="chart"></canvas>
+
+<br>
+
+<a href="index.html">Back</a>
+
+<script src="game.js"></script>
+
+</body>
+</html>
